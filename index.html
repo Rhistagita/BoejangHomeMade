@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1366" />
+  <title>Boejang Homemade</title>
+
+  <!-- Google Font (mirip feel di PDF) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<script>
+function scrollFoto(button, direction) {
+  const track = button.parentElement.querySelector('.foto-track');
+  const cardWidth = track.querySelector('img').offsetWidth;
+  const currentTransform = getComputedStyle(track).transform;
+  let matrix = new DOMMatrix(currentTransform);
+  let currentX = matrix.m41;
+
+  const maxScroll = -(track.scrollWidth - cardWidth);
+  let newX = currentX + direction * -cardWidth;
+
+  if (newX > 0) newX = 0;
+  if (newX < maxScroll) newX = maxScroll;
+
+  track.style.transform = `translateX(${newX}px)`;
+}
+</script>
+
+<body>
+  <div class="page-wrapper">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-logo">
+            <!-- simple circle logo placeholder -->
+            <img src="logo/logo ibu.png" alt="" class="about-img">
+              <circle cx="32" cy="32" r="30" fill="#6B2B6E"/>
+              <g fill="#fff" transform="translate(10,10)">
+                <path d="M14 6c0 0 3-3 8-1 5 2 4 7 1 9-3 2-8 2-10 0-2-2-1-8 1-8z"/>
+              </g>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <div class="brand-name">BOEJANG HOMEMADE</div>
+            <div class="brand-tag">Happiness starts from homemade</div>
+          </div>
+        </div>
+
+        <nav class="main-nav">
+          <a href="#about">About</a>
+          <a href="#produk">Produk</a>
+          <a href="#order">Cara Order</a>
+          <a href="#testimoni" class="active">Testimoni</a>
+          <a href="https://wa.me/6285211661866" class="btn btn-primary" target="_blank">Order Sekarang</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <h1 class="hero-title">Rasa Terbaik untuk <br/>Hari Terbaik</h1>
+          <p class="hero-desc">
+            Kami hadir untuk menjadikan setiap perayaan terasa lebih berkesan melalui rasa homemade yang bukan hanya enak, tapi juga membawa kebahagiaan dalam setiap gigitan.</p>
+          <div class="hero-cta">
+            <a href="https://wa.me/6285211661866" class="btn btn-primary" target="_blank">Order</a>
+            <a href="#produk" class="btn btn-muted">Lihat produk</a>
+          </div>
+        </div>c
+
+        <div class="hero-right">
+          <!-- Illustration placeholder (you can replace with svg/png from PDF) -->
+          <div class="illustration-wrap" aria-hidden="true">
+            <img src="hero/karakter ibu1.png" alt="" class="about-img">
+              <rect x="0" y="0" width="100%" height="100%" fill="transparent" />
+              <!-- stylized baker -->
+              <g transform="translate(30,10)" fill="#2e1233">
+                <ellipse cx="280" cy="180" rx="80" ry="90" fill="#6B2B6E" opacity="0.12"/>
+              </g>
+              <!-- simple character -->
+              <g transform="translate(40,0)" >
+                <circle cx="260" cy="80" r="40" fill="#f7dfe9"/>
+                <path d="M230 120 q60 60 120 0" fill="#fff" stroke="#6B2B6E" stroke-width="3"/>
+                <g transform="translate(190,140)">
+                  <rect x="0" y="0" width="160" height="80" rx="8" fill="#fff" stroke="#6B2B6E" stroke-width="2"/>
+                  <g fill="#6B2B6E">
+                    <circle cx="32" cy="30" r="8"/>
+                    <circle cx="64" cy="30" r="8"/>
+                    <circle cx="96" cy="30" r="8"/>
+                    <circle cx="128" cy="30" r="8"/>
+                  </g>
+                </g>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about" style="background-image:url('about-bg.png'); background-size:cover; background-position:center; background-repeat:no-repeat;">
+  <div class="about-inner">
+    
+    <div class="about-left">
+      <img src="hero/dapur.png" alt="" class="about-img">
+    </div>
+
+    <div class="about-right">
+      <h2 class="section-title">TENTANG<br/><span class="muted">Boejang homade</span></h2>
+
+      <p>Boejang Homemade berawal dari masa pandemi Covid-19, ketika kondisi ekonomi sedang sulit dan kami mencoba bertahan dengan membuat kue dari hobi yang sudah lama ada. Awalnya hanya coba-coba, berbagi rasa ke orang terdekat… ternyata banyak yang suka. Dari situlah usaha ini berkembang hingga menjadi brand rumahan yang dikenal dan dipercaya sampai sekarang.</p>
+      <p>Kami memproduksi berbagai jenis kue, donat, snack box, nasi box, dan hidangan lainnya semuanya dibuat homemade, fresh setiap hari, dan tanpa pengawet. Boejang Homemade juga telah bersertifikat HALAL, sebagai bentuk komitmen kami terhadap kualitas, kebersihan, dan keamanan produk.</p>
+      <p>Kami percaya bahwa kebahagiaan bisa dimulai dari sesuatu yang sederhana, terutama dari makanan yang dibuat sepenuh hati.</p>
+      <p class="italic-small">Happiness Starts From Homemade.</p>
+    </div>
+  </div>
+</section>
+
+<section id="produk" class="produk">
+  <div class="produk-bg"></div> <!-- background foto -->
+
+  <div class="produk-header">
+    <h3>Produk Kami</h3>
+  </div>
+
+  <!-- SLIDER UTAMA (bisa digeser manual tanpa tombol) -->
+  <div class="produk-slider" id="produkSlider">
+
+    <!-- PRODUK 1 -->
+    <article class="produk-card">
+      <div class="foto-slider">
+        <button class="arrow left" onclick="scrollFoto(this, -1)">&#10094;</button>
+        <div class="foto-track">
+          <img src="img/kue-ulang1.jpg" alt="Kue ulang tahun">
+          <img src="poto produk/kue lamaran.jpg" alt="Kue lamaran">
+          <img src="poto produk/kue lamaran2.jpg" alt="Kue lamaran">
+          <img src="poto produk/kue lamaran3.jpg" alt="Kue lamaran">
+          <img src="poto produk/kue lamaran1.jpg" alt="Kue nikahan">
+        </div>
+        <button class="arrow right" onclick="scrollFoto(this, 1)">&#10095;</button>
+      </div>
+      <h4>Kue Ulang Tahun, Lamaran, Nikahan</h4>
+    </article>
+
+    <!-- PRODUK 2 -->
+    <article class="produk-card">
+      <div class="foto-slider">
+        <button class="arrow left" onclick="scrollFoto(this, -1)">&#10094;</button>
+        <div class="foto-track">
+          <img src="poto produk/kue kering.jpg" alt="Kue kering">
+          <img src="poto produk/bugis mandi.jpg" alt="Kue basah">
+          <img src="poto produk/kue sus.jpg" alt="Kue basah">
+          <img src="poto produk/ketan gurih.jpg" alt="Kue basah">
+          <img src="poto produk/lapis legit.jpg" alt="Kue basah">
+          <img src="poto produk/risol.jpg" alt="Kue basah">
+          <img src="poto produk/bugis.jpg" alt="Kue basah">
+          <img src="poto produk/bolu kukus.jpg" alt="Kue basah">
+        </div>
+        <button class="arrow right" onclick="scrollFoto(this, 1)">&#10095;</button>
+      </div>
+      <h4>Kue Kering & Kue Basah</h4>
+    </article>
+
+    <!-- PRODUK 3 -->
+    <article class="produk-card">
+      <div class="foto-slider">
+        <button class="arrow left" onclick="scrollFoto(this, -1)">&#10094;</button>
+        <div class="foto-track">
+          <img src="img/nasibox1.jpg" alt="Nasi box">
+          <img src="poto produk/snack bok.jpg" alt="Snack box">
+        </div>
+        <button class="arrow right" onclick="scrollFoto(this, 1)">&#10095;</button>
+      </div>
+      <h4>Nasi Box & Snack Box</h4>
+    </article>
+
+    <!-- PRODUK 4 -->
+    <article class="produk-card">
+      <div class="foto-slider">
+        <button class="arrow left" onclick="scrollFoto(this, -1)">&#10094;</button>
+        <div class="foto-track">
+          <img src="poto produk/tumpeng.jpg" alt="Tumpeng 1">
+          <img src="poto produk/nasi kuning.jpg" alt="Nasi Kuning">
+        </div>
+        <button class="arrow right" onclick="scrollFoto(this, 1)">&#10095;</button>
+      </div>
+      <h4>Tumpeng Hias</h4>
+    </article>
+
+    <!-- PRODUK 5 -->
+    <article class="produk-card">
+      <div class="foto-slider">
+        <button class="arrow left" onclick="scrollFoto(this, -1)">&#10094;</button>
+        <div class="foto-track">
+          <img src="poto produk/donat1.jpg" alt="Donat">
+          <img src="poto produk/bolen.jpg" alt="Bolen">
+          <img src="poto produk/pizza mini1.jpg" alt="Pizza mini">
+          <img src="poto produk/lukcup1.jpg" alt="Lukcup">
+          <img src="poto produk/puding1.jpg" alt="Pudding">
+        </div>
+        <button class="arrow right" onclick="scrollFoto(this, 1)">&#10095;</button>
+      </div>
+      <h4>Aneka Cemilan (Donat, Bolen, Pizza Mini, dll)</h4>
+    </article>
+
+    <!-- PRODUK 6 -->
+    <article class="produk-card">
+      <div class="foto-slider">
+        <button class="arrow left" onclick="scrollFoto(this, -1)">&#10094;</button>
+        <div class="foto-track">
+          <img src="poto produk/bolu ketan.jpg" alt="Bolu ketan">
+          <img src="poto produk/brownies.jpg" alt="Brownies">
+          <img src="poto produk/bolu pisang.jpg" alt="Bolu pisang">
+          <img src="poto produk/bolu karamel.jpg" alt="Bolu karamel">
+        </div>
+        <button class="arrow right" onclick="scrollFoto(this, 1)">&#10095;</button>
+      </div>
+      <h4>Bolu (Ketan, Jadul, Pisang, Brownies, Caramel, dll)</h4>
+    </article>
+  </div>
+</section>
+
+    <!-- SERTIFIKAT -->
+<section id="sertifikat" class="sertifikat">
+  <div class="sertifikat-container">
+
+    <!-- LEFT: SLIDER -->
+    <div class="sertifikat-left">
+      <h3>Sertifikat Halal & PIRT</h3>
+
+      <div class="sertifikat-slider" tabindex="0">
+
+        <!-- Sertifikat HALAL -->
+        <article class="sertifikat-card">
+          <a href="file pdf/halal.pdf" target="_blank">
+            <div class="sertifikat-media">
+              <img src="file pdf/halal_page-0001.jpg" alt="Sertifikat Halal">
+            </div>
+            <h4>Sertifikat Halal</h4>
+          </a>
+        </article>
+
+        <!-- Sertifikat PIRT -->
+        <article class="sertifikat-card">
+          <a href="file pdf/PIRT BOEJANG HOMEMADE.pdf" target="_blank">
+            <div class="sertifikat-media">
+              <img src="file pdf/PIRT BOEJANG HOMEMADE_page-0001.jpg" alt="Sertifikat PIRT">
+            </div>
+            <h4>Sertifikat PIRT</h4>
+          </a>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- RIGHT: FOTO ANIMASI KAMU -->
+    <div class="sertifikat-right">
+      <img src="hero/sertifikat.png" alt="Animasi Kamu" class="animasi-kamu">
+    </div>
+
+  </div>
+</section>
+
+    <!-- TESTIMONI -->
+    <section id="testimoni" class="testimoni">
+      <div class="testimoni-inner">
+        <div class="testimoni-left">
+          <div class="testimoni-icon">
+            <img src="hero/testimoni.png" alt="" class="about-img">
+              <circle cx="32" cy="32" r="30" fill="#f6e9f4"/>
+              <path d="M20 40c5 6 20 6 25 0" stroke="#f0c7e9" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h4>Testimoni</h4>
+          <div class="testimoni-contact">
+            <div class="phone">085211661866</div>
+            <div class="testimoni-location">
+              <a href="https://maps.app.goo.gl/QiBfcuMNTFMdBFmE6?g_st=aw" target="_blank">
+                📍 Alamat Kami: sumedang, kecamatan paseh, desa cijampe, dusun parugpug
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimoni-slider" tabindex="0">
+          <div class="t-card">"Kuenya lembut, desain sesuai request. Tamu pada nanya di mana pesanannya!" — <strong>Rina, Sumedang</strong></div>
+          <div class="t-card">"Snack box rapi dan pas waktunya. Recommended untuk acara kantor." — <strong>Adit, Bandung</strong></div>
+          <div class="t-card">"Donatnya empuk dan tahan lama. Anak2 suka banget." — <strong>Sani, Sumedang</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <p>hak cipta Rhistariris || 2025</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
